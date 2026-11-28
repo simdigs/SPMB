@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Voting online aman dengan pembayaran QRIS." />
+  <title>SPMB</title>
+  <link rel="icon" href="https://drive.google.com/thumbnail?id=1Bb6tpQrKS4rsumsricRMLM8as_jkqCkF&sz=w32-h32" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #eee;
+      overflow: hidden; /* Mencegah scroll ganda */
+    }
+
+    .iframe-container {
+      width: 100%;
+      height: 100vh;     /* Fallback browser lama */
+      height: 100dvh;    /* Pas di mobile browser (address bar dinamis) */
+      overflow: hidden;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <iframe
+      id="app"
+      title="Aplikasi Voting Online"
+      src="https://script.google.com/macros/s/AKfycbwdfH4UpnRlMoY94QxnQRSBaxgZSP729wbGbL_e1Qr2ODPF8-gc3ywlzDJeQ_4n3DWr/exec"
+      scrolling="yes"
+      sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals"
+      allowfullscreen
+      allow="fullscreen">
+    </iframe>
+  </div>
+</body>
+</html>
